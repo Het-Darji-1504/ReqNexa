@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Get Started — ReqNexa</title>
+  <title>Login — ReqNexa</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -31,28 +31,12 @@
   <main class="login-main">
     <a class="login-back" href="index.html">&larr; Back to Home</a>
     <div class="login-heading">
-      <h1>Create your ReqNexa account</h1>
-      <p>Tell us a little about yourself to get started.</p>
+      <h1>Welcome Back!</h1>
+      <p>Login to your ReqNexa account.</p>
     </div>
 
-    <section class="login-card" aria-label="Account registration form">
+    <section class="login-card" aria-label="Login form">
       <form class="login-form" action="#" method="post">
-        <div class="form-field">
-          <label for="full-name">Full Name</label>
-          <input id="full-name" name="fullName" type="text" placeholder="Enter your full name" autocomplete="name" required />
-        </div>
-
-        <div class="form-field">
-          <label for="gender">Gender</label>
-          <select id="gender" name="gender" required>
-            <option value="" selected disabled>Select gender</option>
-            <option value="female">Female</option>
-            <option value="male">Male</option>
-            <option value="prefer-not-to-say">Prefer not to say</option>
-            <option value="self-describe">Prefer to self-describe</option>
-          </select>
-        </div>
-
         <div class="form-field">
           <label for="email">Email Address</label>
           <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
@@ -60,40 +44,11 @@
 
         <div class="form-field">
           <label for="password">Password</label>
-          <input id="password" name="password" type="password" placeholder="Enter Password of 8 digits" required />
+          <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required />
         </div>
-
-        <div class="form-field">
-          <label for="phone">Phone Number</label>
-          <input id="phone" name="phone" type="tel" placeholder="Enter your phone number" autocomplete="tel" required />
-        </div>
-
-        <div class="form-row">
-          <div class="form-field">
-            <label for="state">State</label>
-            <input id="state" name="state" type="text" placeholder="Enter state" autocomplete="address-level1" required />
-          </div>
-          <div class="form-field">
-            <label for="city">City</label>
-            <input id="city" name="city" type="text" placeholder="Enter city" autocomplete="address-level2" required />
-          </div>
-        </div>
-
-        <fieldset class="form-field" style="border:0">
-          <legend class="account-legend">I am registering as</legend>
-          <div class="account-options">
-            <label class="account-option">
-              <input type="radio" name="accountType" value="individual" required />
-              Individual
-            </label>
-            <label class="account-option">
-              <input type="radio" name="accountType" value="business" required />
-              Business
-            </label>
-          </div>
-        </fieldset>
 
         <button class="btn btn-primary login-submit" type="submit">Continue</button>
+        <p class="auth-switch">Don't have an account? <a href="signup.html">Sign Up</a></p>
       </form>
     </section>
   </main>
