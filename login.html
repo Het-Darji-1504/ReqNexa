@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Started — ReqNexa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="login-page">
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand" aria-label="ReqNexa Home">
+        <svg class="brand-mark" viewBox="0 0 120 132" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M60 6L96 27V50L84 43V34L60 20L36 34V52L24 45V27L60 6Z" fill="#F7F5F0"/>
+          <path d="M24 62V98L48 112V98L36 91V69L24 62Z" fill="#F7F5F0"/>
+          <path d="M96 76V98L60 119L49 113L60 106L84 91V83L96 76Z" fill="#F7F5F0"/>
+          <path d="M60 28L96 49V69L84 76V56L60 42L44 51V106L32 99V44L60 28Z" fill="#B45309"/>
+          <path d="M52 58H72C79 58 84 62 84 68C84 74 79 78 72 78H52V58Z" fill="#F7F5F0"/>
+          <path d="M52 78H64L82 103H67L52 80V78Z" fill="#F7F5F0"/>
+          <rect x="44" y="51" width="12" height="52" fill="#B45309"/>
+        </svg>
+        <div class="brand-text">
+          <div class="brand-wordmark"><span class="req">REQ</span><span class="nexa">NEXA</span></div>
+          <div class="brand-tagline">Materials &bull; Machinery &bull; Chemicals</div>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <main class="login-main">
+    <a class="login-back" href="index.html">&larr; Back to Home</a>
+    <div class="login-heading">
+      <h1>Create your ReqNexa account</h1>
+      <p>Tell us a little about yourself to get started.</p>
+    </div>
+
+    <section class="login-card" aria-label="Account registration form">
+      <form class="login-form" action="#" method="post">
+        <div class="form-field">
+          <label for="full-name">Full Name</label>
+          <input id="full-name" name="fullName" type="text" placeholder="Enter your full name" autocomplete="name" required />
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+        </div>
+
+        <div class="form-field">
+          <label for="phone">Phone Number</label>
+          <input id="phone" name="phone" type="tel" placeholder="Enter your phone number" autocomplete="tel" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="state">State</label>
+            <input id="state" name="state" type="text" placeholder="Enter state" autocomplete="address-level1" required />
+          </div>
+          <div class="form-field">
+            <label for="city">City</label>
+            <input id="city" name="city" type="text" placeholder="Enter city" autocomplete="address-level2" required />
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="gender">Gender</label>
+          <select id="gender" name="gender" required>
+            <option value="" selected disabled>Select gender</option>
+            <option value="female">Female</option>
+            <option value="male">Male</option>
+            <option value="non-binary">Non-binary</option>
+            <option value="prefer-not-to-say">Prefer not to say</option>
+            <option value="self-describe">Prefer to self-describe</option>
+          </select>
+        </div>
+
+        <fieldset class="form-field" style="border:0">
+          <legend class="account-legend">I am registering as</legend>
+          <div class="account-options">
+            <label class="account-option">
+              <input type="radio" name="accountType" value="individual" required />
+              Individual
+            </label>
+            <label class="account-option">
+              <input type="radio" name="accountType" value="business" required />
+              Business
+            </label>
+          </div>
+        </fieldset>
+
+        <button class="btn btn-primary login-submit" type="submit">Continue</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
