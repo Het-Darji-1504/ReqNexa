@@ -380,3 +380,22 @@ body {
   .login-card { padding: 22px 18px; }
   .form-row, .account-options { grid-template-columns: 1fr; }
 }
+
+
+/* ========================================
+   Login / Sign Up page switch link
+   ======================================== */
+.auth-switch {
+  text-align: center;
+  font-size: 0.84rem;
+  color: #59616A;
+  margin-top: -8px;
+}
+.auth-switch a {
+  color: var(--accent-copper);
+  font-weight: 700;
+  text-decoration: none;
+}
+.auth-switch a:hover {
+  text-decoration: underline;
+}
