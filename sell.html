@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Sell Items — ReqNexa</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" /><link rel="stylesheet" href="style.css" /></head>
+<body>
+<header class="navbar"><div class="nav-container">
+<a href="index.html" class="brand" aria-label="ReqNexa Home"><svg class="brand-mark" viewBox="0 0 120 132" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M60 6L96 27V50L84 43V34L60 20L36 34V52L24 45V27L60 6Z" fill="#F7F5F0"/><path d="M24 62V98L48 112V98L36 91V69L24 62Z" fill="#F7F5F0"/><path d="M96 76V98L60 119L49 113L60 106L84 91V83L96 76Z" fill="#F7F5F0"/><path d="M60 28L96 49V69L84 76V56L60 42L44 51V106L32 99V44L60 28Z" fill="#B45309"/><path d="M52 58H72C79 58 84 62 84 68C84 74 79 78 72 78H52V58Z" fill="#F7F5F0"/><path d="M52 78H64L82 103H67L52 80V78Z" fill="#F7F5F0"/><rect x="44" y="51" width="12" height="52" fill="#B45309"/></svg><div class="brand-text"><div class="brand-wordmark"><span class="req">REQ</span><span class="nexa">NEXA</span></div><div class="brand-tagline">Materials &bull; Machinery &bull; Chemicals</div></div></a>
+<nav aria-label="Main navigation"><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="buy.html">Buy Items</a></li><li><a href="sell.html" class="active">Sell Items</a></li><li><a href="buy.html#available">Available Stocks</a></li></ul></nav>
+<a class="profile-avatar" href="login.html" aria-label="Open your profile or log in"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20c.7-3.5 3.2-5.3 7.5-5.3s6.8 1.8 7.5 5.3"/></svg></a>
+</div></header>
+<main class="sell-page">
+<section class="sell-intro"><span class="eyebrow">SELL ON REQNEXA</span><h1>Turn available stock<br /><span>into an opportunity.</span></h1><p>List materials, machinery or components and connect with buyers looking for what you offer.</p><a class="btn btn-primary" href="login.html">Sign in to create a listing <span>→</span></a></section>
+<section class="sell-layout">
+<div class="sell-benefits"><span class="eyebrow">A SIMPLE LISTING FLOW</span><h2>Make your inventory discoverable.</h2><div class="benefit"><b>01</b><div><h3>Add product information</h3><p>Enter a clear title, category, specifications and condition.</p></div></div><div class="benefit"><b>02</b><div><h3>Set your commercial terms</h3><p>Choose a price, unit, minimum order quantity and whether negotiation is available.</p></div></div><div class="benefit"><b>03</b><div><h3>Connect with interested buyers</h3><p>Receive enquiries and discuss the next steps directly.</p></div></div></div>
+<section class="listing-preview"><div class="listing-preview-head"><div><span class="eyebrow">NEW LISTING</span><h2>Product information</h2></div><span class="draft-label">PREVIEW</span></div><form class="listing-form" action="login.html" method="get">
+<label>Product name<input type="text" placeholder="e.g. Industrial steel sheets" /></label>
+<label>Category<select><option>Select a category</option><option>Raw Materials</option><option>Machinery & Equipment</option><option>Components</option><option>Tools & Hardware</option><option>Other Supplies</option></select></label>
+<label>Short description<textarea rows="3" placeholder="Describe the product, grade, condition and key specifications"></textarea></label>
+<div class="listing-two-col"><label>Price<input type="number" placeholder="Enter amount" /></label><label>Unit<select><option>Per unit</option><option>Per kg</option><option>Per metre</option><option>Per lot</option></select></label></div>
+<div class="listing-two-col"><label>Minimum order quantity<input type="number" placeholder="e.g. 10" /></label><label>Availability<select><option>In stock</option><option>Made to order</option></select></label></div>
+<label>Supplier location<input type="text" placeholder="City, State" /></label>
+<fieldset class="negotiation-choice"><legend>Price preference</legend><label><input type="radio" name="negotiable" checked /> Negotiable</label><label><input type="radio" name="negotiable" /> Fixed price</label></fieldset>
+<button class="btn btn-primary listing-submit" type="submit">Continue to sign in</button><p class="form-note">This is a front-end layout preview. Sign-in and listing submission will be connected in a later development step.</p>
+</form></section></section>
+</main>
+<footer class="site-footer"><a href="index.html" class="footer-brand">REQ<span>NEXA</span></a><p>Materials · Machinery · Chemicals</p><span>© 2026 ReqNexa.</span></footer>
+</body></html>
